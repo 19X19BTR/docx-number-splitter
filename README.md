@@ -1,5 +1,7 @@
 # Word 文档按序号拆分
 
+[![CI](https://github.com/19X19BTR/docx-number-splitter/actions/workflows/ci.yml/badge.svg)](https://github.com/19X19BTR/docx-number-splitter/actions/workflows/ci.yml)
+
 一个 200 段的 Word 素材，内容是 `1.` `2.` `3.` 编号的独立条目，要拆成 200 个 docx 文件发出去。手动复制粘贴不现实，就写了这个。
 
 ## 特点
