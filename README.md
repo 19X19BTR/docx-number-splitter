@@ -42,6 +42,16 @@ python split_doc.py --input 素材.docx --outdir ./split_result --prefix 题目_
 | `--outdir` | 输出目录，默认源文件旁边的 `split_result/` |
 | `--prefix` | 文件名前缀，留空用纯序号 |
 
+## 示例
+
+`examples/sample.docx` 是一份 3 段的输入样例，`examples/expected/` 里是对应的期望输出正文：
+
+```bash
+bash examples/run_example.sh
+```
+
+会拆到 `examples/output/` 并自动校验文件名和正文。详细说明见 [`examples/README.md`](examples/README.md)。
+
 ## 拆分规则
 
 ```text
